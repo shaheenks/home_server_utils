@@ -13,7 +13,6 @@ window.CONFIG = {
     { name: "Raspberry Pi Gateway", server: "pi" },
     { name: "Ubuntu Server", server: "ubuntu" },
     { name: "Windows PC", server: "windows" },
-    { name: "OpenWebRX SDR", url: "https://sdr.shaheenks.co.in" },
   ],
 
   // Auto-refresh interval in seconds (0 to disable)
