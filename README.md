@@ -32,10 +32,10 @@ home_server_utils/
 | Endpoint | Description |
 |---|---|
 | `GET /ping` | `{"ok": true, "hostname": "..."}` — reachability check |
-| `GET /status` | Runs all probes in parallel and returns host info plus groups (see below). `network` is only filled in with `Authorization: Bearer <token>` |
+| `GET /status` | Returns host info. With `Authorization: Bearer <token>`, it also returns the `network` addresses, runs all probes in parallel and returns their results in `groups` (see below) |
 | `POST /power` | `{"action": "shutdown" \| "reboot"}` with `Authorization: Bearer <token>`. Returns `202`, then acts after 3s |
 
-The token is the server's power token (created separately, with `make token` or `token.ps1`: see the agent's README in `home-lab`). Without a valid token, `/status` still returns everything except the network addresses, with `"network": {}` and `"authorized": false`. An invalid token gets the same response after a 1s delay. A server with no token never shows its addresses.
+The token is the server's power token (created separately, with `make token` or `token.ps1`: see the agent's README in `home-lab`). Without a valid token, `/status` still returns the rest, with `"network": {}`, `"groups": []` and `"authorized": false`. No probes run, so `"overall": "ok"` then only means that the agent answers. An invalid token gets the same response after a 1s delay. A server with no token never shows its addresses or checks.
 
 ```json
 {
@@ -66,7 +66,7 @@ This is the interface the dashboard depends on. If it changes in the agent, chan
 
 ### Tokens and power actions
 
-- **Tokens on the dashboard:** each server has its own token. Click **Tokens** in the header to add, change or clear them. They're saved in localStorage, so they stay in that browser, across tabs and restarts, until cleared in the dialog. A token unlocks that server's Network card and its **Reboot** and **Shut down** buttons, which stay hidden until its token is saved. A rejected token is dropped, and the dialog marks it as rejected.
+- **Tokens on the dashboard:** each server has its own token. Click **Tokens** in the header to add, change or clear them. They're saved in localStorage, so they stay in that browser, across tabs and restarts, until cleared in the dialog. A token unlocks that server's Network card, its service checks and its **Reboot** and **Shut down** buttons, which stay hidden until its token is saved. A rejected token is dropped, and the dialog marks it as rejected.
 - **Using it:** the dashboard asks for confirmation before acting. After a shutdown, the server stays off until someone powers it on physically.
 
 ## Pages
