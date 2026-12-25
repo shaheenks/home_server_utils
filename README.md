@@ -35,7 +35,7 @@ home_server_utils/
 | `GET /status` | Runs all probes in parallel and returns host info plus groups (see below). `network` is only filled in with `Authorization: Bearer <token>` |
 | `POST /power` | `{"action": "shutdown" \| "reboot"}` with `Authorization: Bearer <token>`. Returns `202`, then acts after 3s |
 
-The token is the server's power token (created when the agent is installed). Without a valid token, `/status` still returns everything except the network addresses, with `"network": {}` and `"authorized": false`. An invalid token gets the same response after a 1s delay. A server with no token never shows its addresses.
+The token is the server's power token (created separately, with `make token` or `token.ps1`: see the agent's README in `home-lab`). Without a valid token, `/status` still returns everything except the network addresses, with `"network": {}` and `"authorized": false`. An invalid token gets the same response after a 1s delay. A server with no token never shows its addresses.
 
 ```json
 {
