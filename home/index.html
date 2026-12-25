@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shaheen Siddique</title>
+  <meta name="description" content="Shaheen Siddique, cloud and applied AI architect in Kochi, India. Profile, code and home lab.">
+  <meta property="og:title" content="Shaheen Siddique">
+  <meta property="og:description" content="Cloud and applied AI architect in Kochi, India. Profile, code and home lab.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.shaheenks.co.in/">
+  <link rel="canonical" href="https://www.shaheenks.co.in/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a5fb4'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+  <style>
+    /* Colours match https://shaheenks.github.io/about/ */
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9; --surface: #ffffff; --ink: #1b2129; --muted: #5d6875;
+      --accent: #1a5fb4; --rule: #e2e6eb; --on: #2a9d5c; --part: #b7791f; --off: #8a94a0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1318; --surface: #171c23; --ink: #e6e9ee; --muted: #9aa5b1;
+        --accent: #7fb0f0; --rule: #26303b; --on: #4cc38a; --part: #e0a840; --off: #6b7682;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+      background: var(--bg); color: var(--ink);
+      font: 16px/1.6 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .wrap { width: 100%; max-width: 928px; margin: 0 auto; padding: 0 24px; }
+
+    header { border-bottom: 1px solid var(--rule); }
+    header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding-top: 14px; padding-bottom: 14px; }
+    header a { color: var(--muted); text-decoration: none; font-size: 0.94rem; }
+    header a:hover { color: var(--accent); }
+    header .site { color: var(--ink); font-weight: 600; }
+    nav { display: flex; gap: 22px; }
+
+    main { flex: 1; padding-top: 72px !important; padding-bottom: 72px !important; }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 10px; }
+    .headline { font-size: 1.3rem; font-weight: 600; color: var(--accent); margin: 0; }
+    .place { color: var(--muted); margin: 2px 0 24px; }
+    .intro { font-size: 1.12rem; max-width: 62ch; margin: 0 0 12px; }
+
+    .cards { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    @media (max-width: 640px) { main { padding-top: 44px !important; } .cards { grid-template-columns: 1fr; margin-top: 36px; } }
+    .card {
+      display: flex; flex-direction: column; height: 100%; padding: 22px 24px;
+      background: var(--surface); border: 1px solid var(--rule); border-radius: 12px;
+      color: var(--ink); text-decoration: none; transition: border-color .15s;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card:focus-visible { border-radius: 12px; }
+    .card h2 { display: flex; justify-content: space-between; font-size: 1.12rem; line-height: 1.35; margin: 0 0 4px; }
+    .card h2 span { color: var(--accent); }
+    .card p { margin: 0; color: var(--muted); }
+    .card .live { margin-top: 12px; color: var(--ink); font-size: 0.94rem; }
+    .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; background: var(--off); }
+    .dot.on { background: var(--on); } .dot.part { background: var(--part); }
+
+    footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.88rem; }
+    footer .wrap { padding-top: 20px; padding-bottom: 28px; }
+    @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="site" href="./" aria-current="page">shaheenks.co.in</a>
+      <nav aria-label="Main">
+        <a href="https://shaheenks.github.io/about/">About</a>
+        <a href="https://dashboard.shaheenks.co.in/">Status</a>
+        <a href="https://github.com/shaheenks">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Shaheen Siddique</h1>
+    <p class="headline">Cloud &amp; Applied AI Architect</p>
+    <p class="place">Kochi, Kerala, India</p>
+    <p class="intro">I design multi-agent AI platforms on Gemini at Google Cloud. Over 15 years I've designed and delivered enterprise cloud transformations on Google Cloud, Azure and AWS.</p>
+    <p class="intro">I also run a small home lab, and you can see whether it's up below.</p>
+
+    <!-- To add a link, copy one <li> -->
+    <ul class="cards">
+      <li><a class="card" href="https://shaheenks.github.io/about/">
+        <h2>About me <span aria-hidden="true">→</span></h2>
+        <p>Experience, key projects, skills and certifications.</p>
+      </a></li>
+      <li><a class="card" href="https://dashboard.shaheenks.co.in/">
+        <h2>System status <span aria-hidden="true">→</span></h2>
+        <p>Dashboard for the servers in my home lab.</p>
+        <p class="live" role="status"><span class="dot" id="dot"></span><span id="live">Checking servers…</span></p>
+      </a></li>
+      <li><a class="card" href="https://github.com/shaheenks">
+        <h2>Code <span aria-hidden="true">→</span></h2>
+        <p>Projects and experiments on GitHub.</p>
+      </a></li>
+      <li><a class="card" href="https://linkedin.com/in/shaheensiddique">
+        <h2>Contact <span aria-hidden="true">→</span></h2>
+        <p>Message me on LinkedIn.</p>
+      </a></li>
+    </ul>
+  </main>
+
+  <footer><div class="wrap">Server status is checked live from your browser.</div></footer>
+
+  <script>
+    // Status agents: /ping is public and only says whether a server answers.
+    // The agents accept requests from shaheenks.co.in and its subdomains only.
+    const AGENTS = ["dev", "rpi", "pc"].map(h => `https://${h}.shaheenks.co.in/agent/ping`);
+
+    const ping = url => fetch(url, { cache: "no-store", signal: AbortSignal.timeout(8000) })
+      .then(r => r.ok, () => false);
+
+    Promise.all(AGENTS.map(ping)).then(results => {
+      const up = results.filter(Boolean).length;
+      document.getElementById("live").textContent = `${up} of ${results.length} servers online`;
+      document.getElementById("dot").className = "dot" + (up === results.length ? " on" : up ? " part" : "");
+    });
+  </script>
+</body>
+</html>
